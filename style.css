@@ -533,10 +533,18 @@ figcaption {
   padding: 20px 24px;
 }
 
-.grid3{list-style:none;padding:0;margin:40px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px}
+.grid3{ 
+  list-style:none;
+  padding:0;
+  margin:40px 0;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;max-width:1000px
+}
+
 .grid3 img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:12px;border:1px solid var(--line)}
-@media (max-width:900px){.grid3{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.grid3{grid-template-columns:1fr}}
+
+@media (max-width:800px){.grid3{grid-template-columns:repeat(2,1fr)}}
 
 .result p {
   margin: 0;
