@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Geolocation attendance system — Abdul</title>
+  <meta name="description" content="Attendance for a construction company that confirms where staff are and who is checking in.">
+  <meta name="theme-color" content="#0E1013">
+  <meta property="og:title" content="Geolocation attendance system — Abdul">
+  <meta property="og:description" content="Attendance for a construction company that confirms where staff are and who is checking in.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../images/favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <article class="case">
+    <a class="back" href="../index.html#work">← All projects</a>
+
+    <h1>Geolocation attendance system</h1>
+    <p class="sum">Attendance for a construction company that confirms where staff are and who is checking in.</p>
+
+    <dl class="facts">
+      <div>
+        <dt>Role</dt>
+        <dd>Designer and developer</dd>
+      </div>
+      <div>
+        <dt>Timeline</dt>
+        <dd>2026</dd>
+      </div>
+      <div>
+        <dt>Tools</dt>
+        <dd>ERPNext, Python server scripts, GPS location, workspace dashboards</dd>
+      </div>
+    </dl>
+
+    <!-- Headline Image Banner -->
+    <figure class="hero2">
+      <img src="../images/casestudy-headline-1.png" alt="Geolocation attendance system overview" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+      <svg style="display:none;" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="800" height="450" fill="#FFF1C2"/>
+        <rect x="180" y="45" width="280" height="360" rx="140" fill="#1F6F43"/>
+        <circle cx="580" cy="135" r="68" fill="#1F6F43" opacity=".5"/>
+      </svg>
+    </figure>
+
+    <div class="body">
+      <h2>The problem</h2>
+      <p>Staff at a construction company work across many sites, while admin and sales staff report to the head office. Supervisors could not easily confirm that people were where they said they were, or that each person was checking in for themselves.</p>
+
+      <h2>How I approached it</h2>
+      <ol class="steps">
+        <li>
+          <h3>Model how the company works</h3>
+          <p>Each site and the head office is recorded as a location with its coordinates and a maximum allowed radius. Site crews check in at their current site and office staff at head office.</p>
+        </li>
+        <li>
+          <h3>Check the location</h3>
+          <p>Check-in captures the GPS position and compares it with the chosen location. Outside the radius, check-in is denied and the message tells the person how many metres away they are. One check-in per day is allowed.</p>
+        </li>
+        <li>
+          <h3>Check the person and the device</h3>
+          <p>Each employee can register up to two devices, one mobile and one laptop. The first check-in registers the device, the second is assigned the remaining type, and a third is blocked. A device registered to someone else, or one that has been disabled, cannot be used.</p>
+        </li>
+        <li>
+          <h3>Stop check-ins for other people</h3>
+          <p>Check-in only works when the logged-in user is the employee, so no one can check in for a colleague. Every blocked attempt is saved to an audit log with who tried, which device, whose device it was, and why it was refused.</p>
+        </li>
+        <li>
+          <h3>Show attendance clearly</h3>
+          <p>I built an ERPNext workspace with a calendar view showing each employee’s present, absent and on-leave days.</p>
+        </li>
+      </ol>
+    </div>
+
+    <div class="pair">
+      <figure>
+        <img src="../images/attendance/location required.png" alt="Device registration blocked on a third device">
+        <figcaption>Trying to check in on a third device is blocked. Each person can only use their registered mobile phone and laptop.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="../images/attendance/far away log in.jfif" alt="Check-in denied due to distance">
+        <figcaption>Check-in denied because the person is too far from the chosen location.</figcaption>
+      </figure>
+    </div>
+
+    <figure>
+      <img src="../images/attendance/attendance-calendar-view.png" alt="Monthly attendance view">
+      <figcaption>The monthly attendance view, with present, late, on-leave and absent days for each employee.</figcaption>
+    </figure>
+
+    <div class="body">
+      <h2>The result</h2>
+      <div class="result">
+        <p>Check-ins are now tied to a real place and a real person. Each one is checked against the site’s coordinates and allowed radius, and every blocked attempt is recorded for review.</p>
+      </div>
+    </div>
+
+    <div class="next">
+      <p>Next project</p>
+      <a href="../index.html#work">Back to all projects →</a>
+    </div>
+  </article>
+</body>
+</html>
