@@ -76,10 +76,7 @@ body {
 }
 
 a {
-  color: var(--ink);
-  text-decoration-color: var(--accent);
-  text-underline-offset: 4px;
-  text-decoration-thickness: 2px;
+  color: var(--accent);
 }
 
 a:hover {
@@ -99,6 +96,14 @@ h1, h2, h3 {
   font-weight: 600;
   letter-spacing: -0.03em;
   margin: 0;
+}
+
+.subhead {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  font-size: 2rem;
+  margin: 0;
+  color: var(--accent);
 }
 
 /* Navigation */
@@ -191,6 +196,10 @@ nav a:hover {
 
 .intro .hl-alt {
   color: #03a189;
+}
+
+@media (max-width:640px) {
+  .hey {letter-spacing: -0.1rem;}
 }
 
 @media (prefers-color-scheme: light) {
